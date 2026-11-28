@@ -1,0 +1,19 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+# Local/runtime data
+.n8n/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Temporary exports and backups
+*.bak
+*.tmp
