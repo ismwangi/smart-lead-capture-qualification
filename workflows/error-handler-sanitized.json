@@ -1,0 +1,55 @@
+{
+  "name": "Error Handler - Smart Lead Capture",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "error-trigger-node",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "sendTo": "YOUR_NOTIFICATION_EMAIL@example.com",
+        "subject": "\t[WORKFLOW ERROR] {{ $json.workflow.name }}",
+        "message": "= <h2>Workflow Execution Failed</h2>  <p>An error occurred during the execution of an n8n workflow.</p>  <hr>  <h3>Workflow Details</h3> <p><strong>Workflow:</strong> {{ $json.workflow.name }}</p> <p><strong>Workflow ID:</strong> {{ $json.workflow.id }}</p>  <h3>Execution Details</h3> <p><strong>Execution ID:</strong> {{ $json.execution.id }}</p> <p><strong>Execution Mode:</strong> {{ $json.execution.mode }}</p> <p><strong>Failed Node:</strong> {{ $json.execution.lastNodeExecuted }}</p>  <p><strong>Error Message:</strong><br> {{ $json.execution.error.message }}</p>  <p><strong>Execution URL:</strong><br> <a href=\"{{ $json.execution.url }}\">Open Execution in n8n</a></p>  <hr>  <h3>Technical Details</h3> <p><strong>Retry Of:</strong> {{ $json.execution.retryOf || 'N/A' }}</p>  <p><strong>Stack Trace:</strong></p> <pre>{{ $json.execution.error.stack }}</pre>  <hr>  <p>This is an automated notification from your Smart Lead Capture error handler.</p>",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "send-error-email-node",
+      "name": "Send a message"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true,
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "nodeGroups": []
+}
