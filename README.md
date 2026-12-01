@@ -2,7 +2,7 @@
 
 An AI-assisted lead management workflow built with **n8n, Google Forms, Google Sheets, Google Gemini and Gmail**. The system captures property enquiries, standardises lead data, checks for duplicates, scores each new lead, stores the assessment and sends email notifications for HOT and WARM leads.
 
-> **Project status:** Version 1.0 — core workflow built, published and tested with mock submissions. The scoring rubric has been refined; further validation with real-world enquiries is planned.
+
 
 ## What it does
 
@@ -138,6 +138,7 @@ The revised scoring rubric has not yet been fully validated against a representa
 Possible future improvements include follow-up reminders, configurable scoring thresholds, richer reporting and deployment to a reliable hosted n8n environment.
 
 ## Author
+Isaac Mwangi
 
 **Isaac Mwangi**  
 GitHub: [@ismwangi](https://github.com/ismwangi)
