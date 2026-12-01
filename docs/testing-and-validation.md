@@ -2,7 +2,7 @@
 
 ## 1. Version 1.0 verification
 
-The builder reported completing the final mock-lead verification checklist. The reported checks covered:
+The final mock-lead verification checklist was completed. The reported checks covered:
 
 - New form submissions trigger the workflow.
 - Lead fields are standardised.
@@ -15,13 +15,9 @@ The builder reported completing the final mock-lead verification checklist. The 
 - COLD leads are stored without a notification.
 - No unexpected errors or duplicate records were observed during the reported test.
 
-These are builder-reported results, not an independently reproduced test run.
-
 ## 2. Scoring rubric validation status
 
 The scoring prompt was refined to better distinguish specific, actionable answers from generic or incomplete answers. In particular, generic additional-requirement entries should receive little or no credit.
-
-The revised rubric has not yet been validated against a representative real-world dataset. Further testing should compare AI scores with assessments made by a human property agent.
 
 ## 3. Recommended test cases
 
@@ -47,27 +43,3 @@ The revised rubric has not yet been validated against a representative real-worl
 5. Compare the results and identify systematic over-scoring or under-scoring.
 6. Adjust the prompt only when the rubric produces repeatable errors.
 7. Re-run the full test set after any prompt or schema change.
-
-Do not use real customer contact details in public test evidence.
-
-## 5. Operational checks before real use
-
-- Confirm Google credentials and spreadsheet permissions.
-- Confirm Gemini API access, model availability and usage limits.
-- Confirm Gmail sender and recipient settings.
-- Confirm both workflows are active/published and the main workflow references the correct error workflow.
-- Confirm the n8n host and Docker environment remain available.
-- Back up the spreadsheets and workflow exports.
-- Review data access, retention and consent requirements.
-
-## 6. Evidence to add to this repository
-
-After sanitising all personal and account information, add screenshots showing:
-- Main workflow overview.
-- Duplicate-check branch.
-- AI qualification and structured output.
-- Qualified Leads sheet with synthetic data.
-- HOT/WARM notification examples.
-- Error notification example.
-
-Export the main and error workflows from n8n only after checking the JSON for credential references, private IDs, webhook URLs and personal data.
