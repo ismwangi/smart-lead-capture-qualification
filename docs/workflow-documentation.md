@@ -56,7 +56,6 @@ Urgency is a separate assessment:
 - MEDIUM: intended move within approximately one month.
 - LOW: later than one month, or unclear.
 
-The exact prompt should be reviewed in the exported workflow before making changes to the rubric.
 
 ## 4. Expected structured output
 
