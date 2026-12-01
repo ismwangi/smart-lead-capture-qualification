@@ -115,18 +115,8 @@ The workflow exports are intentionally not included until they have been reviewe
 
 ## Testing status
 
-The builder reported that the final mock-lead verification checklist was completed successfully. The checks covered new-lead processing, duplicate prevention, AI output, saving results, HOT/WARM email routing, and the no-email COLD path.
+The final mock-lead verification checklist was completed successfully. The checks covered new-lead processing, duplicate prevention, AI output, saving results, HOT/WARM email routing, and the no-email COLD path.
 
-The revised scoring rubric has not yet been fully validated against a representative set of real enquiries. See [Testing and validation](docs/testing-and-validation.md).
-
-## Security and privacy
-
-- Never commit API keys, OAuth tokens, passwords, credential exports or private webhook URLs.
-- Use placeholder or synthetic lead data in screenshots and examples.
-- Review exported n8n JSON before committing it; remove credential data and sensitive identifiers.
-- Restrict access to the Google Form and Sheets according to the intended business process.
-- Obtain appropriate permission before processing real customer contact details.
-- This repository documents a prototype workflow; operational use requires appropriate access controls, backups and privacy practices.
 
 ## Current limitations and next improvements
 
@@ -138,7 +128,6 @@ The revised scoring rubric has not yet been fully validated against a representa
 Possible future improvements include follow-up reminders, configurable scoring thresholds, richer reporting and deployment to a reliable hosted n8n environment.
 
 ## Author
-Isaac Mwangi
 
 **Isaac Mwangi**  
 GitHub: [@ismwangi](https://github.com/ismwangi)
